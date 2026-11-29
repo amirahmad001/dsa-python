@@ -3,3 +3,4 @@
 3. Valid Anagram - we can use hashmap to store once and for other string just delete if nothing left at last its anagram or we can compare by sorting
 4. Two Sum - first iterate over nums and checked if target - nums[i] already exist in hashmap if yes returned that key value and i else stored for later check
 5. Majority Element - Moore's Voting Algorithm for reducing space or we can use hashing 
+6. Group Anagram - we cant use list as dict key so make it tuple(the count of each number using list of 26 size) and then store all values against keys and then at  list return all values of dict
