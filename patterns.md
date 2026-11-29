@@ -2,3 +2,4 @@
 2. Contains Duplicate - we can use hash map(dictionary in python) technique and iterate over loop OR we can just use set and compare length of both
 3. Valid Anagram - we can use hashmap to store once and for other string just delete if nothing left at last its anagram or we can compare by sorting
 4. Two Sum - first iterate over nums and checked if target - nums[i] already exist in hashmap if yes returned that key value and i else stored for later check
+5. Majority Element - Moore's Voting Algorithm for reducing space or we can use hashing 
