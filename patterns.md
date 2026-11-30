@@ -4,4 +4,4 @@
 4. Two Sum - first iterate over nums and checked if target - nums[i] already exist in hashmap if yes returned that key value and i else stored for later check
 5. Majority Element - Moore's Voting Algorithm for reducing space or we can use hashing 
 6. Group Anagram - we cant use list as dict key so make it tuple(the count of each number using list of 26 size) and then store all values against keys and then at  list return all values of dict
-7.Top K Frequent Elements - we can use hmap and sort them in reverse with values OR we can use a freq counter list that will keep value based on their occurance like if [1,2,2,3] 1 and occurs once it will stay in index 1 
+7.Top K Frequent Elements - we can use hmap and sort them in reverse with values OR we can use a freq counter list that will keep value based on their occurance like if [1,2,2,3] 1 and occurs once it will stay in index 1. this is called as bucket sort algo
