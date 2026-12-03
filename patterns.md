@@ -10,3 +10,6 @@
 10. Valid Palindrome - use two pointer move  both direction and compare
 11. Reverse String - use two pointer(we dont need temp in python just swap simultenuosly) or stack also we can use
 12.Merge Sorted Array- When merging in-place with extra space at the end, compare from the largest elements and fill from right to left. Maintain the invariant that everything to the right of last is already correctly placed. OR we can use extra array but not good
+13. Move Zeroes - Two Pointers — Slow/Fast Pointer (In-place Compaction)
+  - Use a fast pointer to scan every element and a slow pointer (insert) to track the position where the next valid element belongs.
+  - When the fast pointer finds a non-zero element, place it at the slow pointer and advance the slow pointer; this preserves the relative order and avoids extra s          pace.
