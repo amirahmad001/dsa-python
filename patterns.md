@@ -8,4 +8,5 @@
 8. Product of array except self -  find pref and suff in diff array and then iterate through loop and insert suff and pref prod except that elementhandling length 0 and n OR need to reduce space
 9. Longest Consecutive Sequence - we can have a start of seq by checking if num[i] -1 exist or not if yes then its not start so we skip if it doesnt present then its start and we can continue cheking max lngth of sequence
 10. Valid Palindrome - use two pointer move  both direction and compare
-11. Reverse String - use two pointer(we dont need temp in python just swap simultenuosly) or stack also we can use 
+11. Reverse String - use two pointer(we dont need temp in python just swap simultenuosly) or stack also we can use
+12.Merge Sorted Array- When merging in-place with extra space at the end, compare from the largest elements and fill from right to left. Maintain the invariant that everything to the right of last is already correctly placed. OR we can use extra array but not good
