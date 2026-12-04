@@ -13,3 +13,5 @@
 13. Move Zeroes - Two Pointers — Slow/Fast Pointer (In-place Compaction)
   - Use a fast pointer to scan every element and a slow pointer (insert) to track the position where the next valid element belongs.
   - When the fast pointer finds a non-zero element, place it at the slow pointer and advance the slow pointer; this preserves the relative order and avoids extra s          pace.
+13. Two Sum II - Input Array Is Sorted - Use Two pointer OR we can use hasmap
+14. 3Sum - sort the array and then iterate over loop and using two sum approach find triplet
