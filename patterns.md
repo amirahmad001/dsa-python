@@ -17,3 +17,4 @@
 14. 3Sum - sort the array and then iterate over loop and using two sum approach find triplet
 15. Valid Sudoku - check all row,col and 3*3 matrix
 16. Sort Colors - store freq in an array of const size and then put same in original array using that counter
+17. Container With Most Water - use two pointer and decrease which has lower height after each comparison
