@@ -18,3 +18,4 @@
 15. Valid Sudoku - check all row,col and 3*3 matrix
 16. Sort Colors - store freq in an array of const size and then put same in original array using that counter
 17. Container With Most Water - use two pointer and decrease which has lower height after each comparison
+18. Running Sum of 1d Array - start from 1 and calculate i + (i-1) values
