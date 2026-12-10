@@ -19,4 +19,5 @@
 16. Sort Colors - store freq in an array of const size and then put same in original array using that counter
 17. Container With Most Water - use two pointer and decrease which has lower height after each comparison
 18. Running Sum of 1d Array - start from 1 and calculate i + (i-1) values
-19. Find Pivot Index - we can use two loop OR we can get sum of array and check on every elem while looping if excluding that elem both side equal or not
+19. Find Pivot Index - we can use two loop OR we can get sum of array and check on every elem while looping if excluding that   elem both side equal or not
+20. Range Sum Query Immutable -Precompute cumulative sums; for any range, subtract the prefix sum before left from the prefix    sum at right.
